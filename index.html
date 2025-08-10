@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pattie & Maggie Forever</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+    :root {
+      --highlight: #9b5de5;
+      --accent: #f15bb5;
+      --light-card: #fcebff;
+      --bg: linear-gradient(to bottom, #ede7f6, #f3e5f5);
+      --text: #2a1a3a;
+    }
+
+    body {
+      font-family: 'Pacifico', cursive;
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    header, section {
+      padding: 2rem;
+      text-align: center;
+    }
+
+    h1, h2, h3 {
+      color: var(--highlight);
+    }
+
+    h1 {
+      animation: glowText 3s ease-in-out infinite;
+    }
+
+    @keyframes glowText {
+      0%, 100% {
+        color: #9b5de5;
+        text-shadow: 0 0 8px #9b5de5;
+      }
+      50% {
+        color: #000;
+        text-shadow: 0 0 8px #000;
+      }
+    }
+
+    .letters {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+
+    .letter {
+      background: var(--light-card);
+      padding: 1rem;
+      border-radius: 1rem;
+      max-width: 300px;
+      color: var(--text);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .timeline {
+      margin-top: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .timeline-item {
+      background: var(--light-card);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.5rem;
+      border-radius: 0.5rem;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      color: var(--text);
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+      margin-top: 2rem;
+    }
+
+    .gallery img {
+      width: 150px;
+      border-radius: 1rem;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    blockquote {
+      font-style: italic;
+      color: var(--accent);
+      margin: 2rem auto;
+      max-width: 600px;
+    }
+
+    /* Flowing Emoji Hearts */
+    .floating-heart {
+      position: fixed;
+      top: 100%;
+      font-size: 2rem;
+      pointer-events: none;
+      animation: floatUp 6s linear forwards;
+      opacity: 0.8;
+      z-index: 9999;
+      text-shadow: 0 0 10px white;
+    }
+
+    @keyframes floatUp {
+      to {
+        transform: translateY(-120vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pattie & Maggie Forever</h1>
+    <p>Built for the realest besties 💜</p>
+  </header>
+
+  <section class="letters">
+    <div class="letter">
+      <h3>Pattie’s Note</h3>
+      <p>You’re my rock, my hype girl, and my chaos twin 💥 Love you forever!</p>
+    </div>
+    <div class="letter">
+      <h3>Maggie’s Note</h3>
+      <p>Besties for life? Nah, we’re besties for *eternity*. You mean the world to me 💫</p>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <h2>🕰 Our Timeline</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>2022 - They Met 👯‍♀️</h3>
+        <p>We met in high school and instantly clicked and developed a bond</p>
+      </div>
+      <div class="timeline-item">
+        <h3>30th July 2024 - Besties Officially 💜</h3>
+        <p>We sealed our bond under the rain when it became tight and special to both of us — still growing tho</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>📸 Bestie Moments</h2>
+    <div class="gallery">
+      <img src="https://via.placeholder.com/150" alt="Bestie Pic">
+      <img src="https://via.placeholder.com/150" alt="Bestie Pic">
+      <img src="https://via.placeholder.com/150" alt="Bestie Pic">
+    </div>
+  </section>
+
+  <section>
+    <h2>✨ Bestie Code</h2>
+    <blockquote>
+      “If we’re not causing a scene, are we even hanging out?”
+    </blockquote>
+    <blockquote>
+      “No one gets me like she does. Period.” – Maggie
+    </blockquote>
+    <blockquote>
+      “She's my calm *and* my storm. Maggie-style loyalty hits different.” – Pattie
+    </blockquote>
+  </section>
+<footer>
+    &copy; 2025 Built with love by Amani.
+  </footer>
+  <!-- 🩷 Floating Emoji Hearts -->
+  <script>
+    const heartEmojis = ["💜", "🖤", "✨", "💕", "🌸"];
+    setInterval(() => {
+      const heart = document.createElement("div");
+      heart.classList.add("floating-heart");
+      heart.innerText = heartEmojis[Math.floor(Math.random() * heartEmojis.length)];
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = (Math.random() * 2 + 1.5) + "rem";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 6000);
+    }, 300);
+  </script>
+</body>
+</html>
